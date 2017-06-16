@@ -3,18 +3,20 @@ Welcome to the 1Msongs wiki!
 Marko Kauppinen / Jan Lindholm
 
 Projekti-ideat
-•	Python
-•	signaalit
+* Python
+* signaalit
 
-•	Python - rajapinnat (Jan)
-•	Microservice - RESTful (Jan)
-•	musipedia.org (Jan)
-•	Machine Learning - Self-Organized Maps (Marko)
-•	GPU (Marko)
-•	SQL, MySQL WorkBench (Jan)
-•	GITHub 
-•	FrameWork, Virtualization (Marko)
-•	
+* Python - rajapinnat (Jan)
+* Microservice - RESTful (Jan)
+* musipedia.org (Jan)
+* Machine Learning - Self-Organized Maps (Marko)
+* GPU (Marko)
+* SQL, MySQL WorkBench (Jan)
+* GITHub 
+* FrameWork, Virtualization (Marko)
+* 
+
+
 
 Näyte -> 
 id	start_time	end_time	duration	tempo	frequency	amplitude	pitch
